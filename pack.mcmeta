@@ -1,7 +1,7 @@
 {
 	"pack": {
 		"description": [
-			"Storage Books v0.1.0\n",
+			"Storage Books\n",
 			"チェストに作用してアイテムを出し入れする \"Storage Book\" を追加します"
 		],
 		"min_format": [
