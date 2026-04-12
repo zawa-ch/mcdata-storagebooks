@@ -1,0 +1,121 @@
+{
+	"description": {
+		"text": "storage book"
+	},
+	"exclusive_set": [],
+	"supported_items": "minecraft:enchanted_book",
+	"primary_items": [],
+	"weight": 1,
+	"max_level": 1,
+	"min_cost": {
+		"base": 0,
+		"per_level_above_first": 0
+	},
+	"max_cost": {
+		"base": 0,
+		"per_level_above_first": 0
+	},
+	"anvil_cost": 4,
+	"slots": [
+		"mainhand"
+	],
+	"effects": {
+		"minecraft:hit_block": [
+			{
+				"effect": {
+					"type": "minecraft:run_function",
+					"function": "storage_books:simple_storage_book/store_items"
+				},
+				"requirements": {
+					"condition": "all_of",
+					"terms": [
+						{
+							"condition": "any_of",
+							"terms": [
+								{
+									"condition": "minecraft:block_state_property",
+									"block": "minecraft:chest",
+									"properties": {
+										"type": "single"
+									}
+								},
+								{
+									"condition": "minecraft:block_state_property",
+									"block": "minecraft:copper_chest",
+									"properties": {
+										"type": "single"
+									}
+								},
+								{
+									"condition": "minecraft:block_state_property",
+									"block": "minecraft:waxed_copper_chest",
+									"properties": {
+										"type": "single"
+									}
+								},
+								{
+									"condition": "minecraft:block_state_property",
+									"block": "minecraft:exposed_copper_chest",
+									"properties": {
+										"type": "single"
+									}
+								},
+								{
+									"condition": "minecraft:block_state_property",
+									"block": "minecraft:waxed_exposed_copper_chest",
+									"properties": {
+										"type": "single"
+									}
+								},
+								{
+									"condition": "minecraft:block_state_property",
+									"block": "minecraft:oxidized_copper_chest",
+									"properties": {
+										"type": "single"
+									}
+								},
+								{
+									"condition": "minecraft:block_state_property",
+									"block": "minecraft:waxed_oxidized_copper_chest",
+									"properties": {
+										"type": "single"
+									}
+								},
+								{
+									"condition": "minecraft:block_state_property",
+									"block": "minecraft:weathered_copper_chest",
+									"properties": {
+										"type": "single"
+									}
+								},
+								{
+									"condition": "minecraft:block_state_property",
+									"block": "minecraft:waxed_weathered_copper_chest",
+									"properties": {
+										"type": "single"
+									}
+								},
+								{
+									"condition": "minecraft:block_state_property",
+									"block": "minecraft:trapped_chest",
+									"properties": {
+										"type": "single"
+									}
+								}
+							]
+						},
+						{
+							"condition": "minecraft:entity_properties",
+							"entity": "this",
+							"predicate": {
+								"type_specific": {
+									"type": "minecraft:player"
+								}
+							}
+						}
+					]
+				}
+			}
+		]
+	}
+}

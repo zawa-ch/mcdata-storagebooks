@@ -1,0 +1,33 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		"minecraft:writable_book",
+		"minecraft:lapis_lazuli",
+		"minecraft:ender_chest",
+		"minecraft:redstone_torch"
+	],
+	"result": {
+		"id": "minecraft:enchanted_book",
+		"components": {
+			"minecraft:enchantments": {
+				"storage_books:queueing_storage_book": 1
+			},
+			"minecraft:max_stack_size": 1,
+			"minecraft:item_name": {
+				"translate": "item.queueing_storage_book.name",
+				"fallback": "queueing storage book"
+			},
+			"minecraft:tool": {
+				"rules": [],
+				"can_destroy_blocks_in_creative": false
+			},
+			"minecraft:rarity": "uncommon",
+			"minecraft:tooltip_display": {
+				"hidden_components": [
+					"minecraft:enchantments"
+				]
+			}
+		},
+		"count": 1
+	}
+}
