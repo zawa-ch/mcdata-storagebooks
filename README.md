@@ -6,9 +6,19 @@ Storage Book を追加するデータパック
 
 このデータパックは、チェストの中身を収めることができる不思議な本、 **Storage Book** を追加する [Minecraft Java Edition](https://www.minecraft.net/about-minecraft) 用のデータパックです。
 
-## 対応するベースゲーム
+### 対応するベースゲーム
 
 Minecraft Java Edition 26.1
+
+## 内容
+
+- /
+	- storagebooks-data  
+		データパックフォルダ
+	- docs  
+		このデータパックで追加される要素のドキュメント
+	- README.md  
+		このドキュメント
 
 ## 追加されるアイテム
 
