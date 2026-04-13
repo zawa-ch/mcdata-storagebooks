@@ -1,0 +1,5 @@
+# Build result
+build/
+
+# Build intermediate product
+.build.pre
